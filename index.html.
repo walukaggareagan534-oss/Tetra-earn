@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TETRA EARN</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+}
+header {
+  background: #172b46;
+  padding: 22px;
+  text-align: center;
+}
+h1 { color: #25d9a0; }
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  padding: 15px;
+  background: #20344c;
+  flex-wrap: wrap;
+}
+a { color: #25d9a0; text-decoration: none; }
+main {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+}
+.card {
+  background: #1d2b40;
+  padding: 22px;
+  margin: 18px 0;
+  border-radius: 12px;
+}
+.btn {
+  display: inline-block;
+  background: #25d9a0;
+  color: #102033;
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>TETRA EARN</h1>
+<p>Connect. Participate. Discover opportunities.</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#earn">Earn</a>
+<a href="#referral">Referral</a>
+<a href="#chat">Community</a>
+</nav>
+
+<main>
+
+<section id="home" class="card">
+<h2>Welcome to TETRA EARN</h2>
+<p>A platform designed to connect members with opportunities
+and referral information.</p>
+</section>
+
+<section id="earn" class="card">
+<h2>Earn Opportunities</h2>
+<p>Explore opportunities and understand their requirements
+before participating.</p>
+<p>No earnings are guaranteed.</p>
+</section>
+
+<section id="referral" class="card">
+<h2>Referral Programme</h2>
+<p>Visit Lofthela through the official referral link below.
+Any referral benefit depends on Lofthela's actual terms
+and qualifying conditions.</p>
+<a class="btn"
+href="https://www.lofthela.com/user/register.php?ref=xtrailer"
+target="_blank" rel="noopener">
+Visit Lofthela
+</a>
+</section>
+
+<section id="chat" class="card">
+<h2>Community Chat</h2>
+<p>Community chat integration will be connected
+after the backend is configured.</p>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 TETRA EARN</p>
+<p>Participation is subject to applicable platform rules.</p>
+</footer>
+
+</body>
+</html>
